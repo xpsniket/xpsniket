@@ -1,3 +1,5 @@
+<img src="asset\1798055597733.gif" alt="Banner" width="100%" />
+
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm Susobhan Pradhan</h1>
 <h3 align="center">BTech Student</h3>
 
@@ -7,7 +9,6 @@
   </a>
 </p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 - Developer by Profession ;
