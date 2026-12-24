@@ -1,13 +1,7 @@
 <img src="asset\1798055597733-ezgif.com-gif-maker.gif" alt="Banner" width="100%" />
 
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm Susobhan Pradhan</h1>
+<h1 align="left">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm Susobhan Pradhan</h1>
 <h3 align="center">BTech Student</h3>
-
-<p align="center">
-  <a href="https://komarev.com/ghpvc/?username=xpsniket">
-    <img src="https://komarev.com/ghpvc/?username=xpsniket&label=Profile%20views&color=00FFFF&style=flat-square" alt="xpsniket's profile views" />
-  </a>
-</p>
 
 
 ## 📌 About Me
